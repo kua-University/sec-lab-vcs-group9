@@ -11,12 +11,12 @@
 ## Sprint Planning (Prioritization, Tasks & Estimates)
 | Story | Priority (MoSCoW) | Tasks | Estimate | Assignee |
 | :--- | :--- | :--- | :--- | :--- |
-| 1. Sign up & log in | Must | Signup/login UI, validation, DB user record, auth tests | 5 pts | TBD |
-| 2. Browse & search | Must | Catalog grid, search/filter logic, query hook, UI check | 5 pts | TBD |
-| 3. Product details & stock | Should | Detail view, stock badge, out-of-stock state | 3 pts | TBD |
-| 4. Shopping cart | Must | Add/qty/remove state, subtotal calc, cart persistence | 5 pts | TBD |
-| 5. Order & confirmation | Must | Checkout form, order creation, receipt screen | 8 pts | TBD |
-| 6. Admin listings | Could | Add/edit form, validation, catalog refresh | 5 pts | TBD |
+| 1. Sign up & log in | Must | Signup/login UI, validation, DB user record, auth tests | 5 pts | Kephrem2002-bot(Kidus Ephrem) |
+| 2. Browse & search | Must | Catalog grid, search/filter logic, query hook, UI check | 5 pts | Kephrem2002-bot(Kidus Ephrem)  |
+| 3. Product details & stock | Should | Detail view, stock badge, out-of-stock state | 3 pts | Jewexpro(Juhar Abdu) |
+| 4. Shopping cart | Must | Add/qty/remove state, subtotal calc, cart persistence | 5 pts | eyob-857(Eyob Habtamu) |
+| 5. Order & confirmation | Must | Checkout form, order creation, receipt screen | 8 pts | fenen-sh(Fenen Sheleme) |
+| 6. Admin listings | Could | Add/edit form, validation, catalog refresh | 5 pts | eyosiyasabera090-star |
 ## Sprint Review Notes
 - **Prioritized Stories & Breakdown:** Completed 6 user stories (auth, search/catalog, product details, cart, checkout, admin listings) with MoSCoW priorities, tasks, and point estimates.
 - **Tracking Board:** Set up GitHub Projects board with Backlog, To Do, In Progress, and Done columns.
