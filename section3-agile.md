@@ -17,3 +17,12 @@
 | 4. Shopping cart | Must | Add/qty/remove state, subtotal calc, cart persistence | 5 pts | TBD |
 | 5. Order & confirmation | Must | Checkout form, order creation, receipt screen | 8 pts | TBD |
 | 6. Admin listings | Could | Add/edit form, validation, catalog refresh | 5 pts | TBD |
+## Sprint Review Notes
+- **Prioritized Stories & Breakdown:** Completed 6 user stories (auth, search/catalog, product details, cart, checkout, admin listings) with MoSCoW priorities, tasks, and point estimates.
+- **Tracking Board:** Set up GitHub Projects board with Backlog, To Do, In Progress, and Done columns.
+- **Challenges:** Unclear scope handoff across Lab 2 sections and coordinating async availability with teammates.
+
+## Sprint Retrospective
+- **What Went Well:** Fast Git/PR workflow on `sec-lab-vcs-group9` and clean conflict resolution on `README.md`.
+- **What Could Be Improved:** Earlier confirmation from the class rep on exact deliverables and clearer assignee splits before starting.
+- **Action Items for Next Sprint:** Lock in Section 2 UML/linter handoff with teammates, assign remaining story owners, and complete peer PR reviews/approvals before the deadline.
