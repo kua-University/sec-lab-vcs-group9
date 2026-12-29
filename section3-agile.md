@@ -12,7 +12,7 @@
 | Story | Priority (MoSCoW) | Tasks | Estimate | Assignee |
 | :--- | :--- | :--- | :--- | :--- |
 | 1. Sign up & log in | Must | Signup/login UI, validation, DB user record, auth tests | 5 pts | Kephrem2002-bot(Kidus Ephrem) |
-| 2. Browse & search | Must | Catalog grid, search/filter logic, query hook, UI check | 5 pts | Kephrem2002-bot(Kidus Ephrem)  |
+| 2. Browse & search | Must | Catalog grid, search/filter logic, query hook, UI check | 5 pts | FaibaFury(Faris Ibrahim)  |
 | 3. Product details & stock | Should | Detail view, stock badge, out-of-stock state | 3 pts | Jewexpro(Juhar Abdu) |
 | 4. Shopping cart | Must | Add/qty/remove state, subtotal calc, cart persistence | 5 pts | eyob-857(Eyob Habtamu) |
 | 5. Order & confirmation | Must | Checkout form, order creation, receipt screen | 8 pts | fenen-sh(Fenen Sheleme) |
